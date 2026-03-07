@@ -5,7 +5,6 @@ import FadeUp from '@/components/ui/FadeUp'
 import OrangeButton from '@/components/ui/OrangeButton'
 import Image from 'next/image'
 import { Microscope, Users, GraduationCap, ArrowUpRight, MapPin, Mail, Zap, Heart } from 'lucide-react'
-import type { Metadata } from 'next'
 
 const perks = [
     { icon: <Microscope size={24} />, title: 'Cutting-Edge Science', desc: 'Work with state-of-the-art bioreactors and advanced analytical equipment on truly innovative projects.' },
@@ -20,6 +19,7 @@ const locations = [
 
 export default function CareersPage() {
     return (
+        <main className="flex-1 w-full">
         <div className="bg-white min-h-screen">
             {/* Hero */}
             <section className="relative overflow-hidden bg-white pt-[100px] pb-16 lg:pb-24 lg:pt-[140px]">
@@ -169,6 +169,11 @@ export default function CareersPage() {
                     </FadeUp>
                 </div>
             </section>
-        </div>
+        </div>
+        </main>
     )
 }
+
+
+
+

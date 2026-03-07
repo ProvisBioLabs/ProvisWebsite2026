@@ -63,7 +63,7 @@ const HeroSection: React.FC = () => {
                         <h1 className="h-title" style={{
                             fontSize: 'clamp(52px, 7vw, 88px)',
                             fontWeight: 800, lineHeight: 1.0, letterSpacing: '-0.04em',
-                            color: '#0D0D0D', marginBottom: 26,
+                            color: '#3d1900', marginBottom: 26,
                         }}>
                             Advancing<br />
                             <span style={{ color: '#F26522' }}>Life Sciences.</span><br />
@@ -140,7 +140,7 @@ const HeroSection: React.FC = () => {
                                 <div style={{
                                     fontSize: 'clamp(30px, 3.5vw, 44px)',
                                     fontWeight: 800, letterSpacing: '-0.04em',
-                                    color: '#0D0D0D', lineHeight: 1, marginBottom: 6,
+                                    color: '#3d1900', lineHeight: 1, marginBottom: 6,
                                 }}>
                                     {s.value}
                                     {i === 0 && <span style={{ color: '#F26522' }}>+</span>}
@@ -163,3 +163,4 @@ const HeroSection: React.FC = () => {
 };
 
 export default HeroSection;
+

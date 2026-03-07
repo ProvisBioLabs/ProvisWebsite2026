@@ -19,6 +19,7 @@ export default function PartnersPage() {
     }, {} as Record<string, typeof activeRegion.partners>)
 
     return (
+        <main className="flex-1 w-full">
         <div className="bg-white min-h-screen">
 
             {/* ── Hero ── */}
@@ -117,11 +118,13 @@ export default function PartnersPage() {
                                                 {/* ── Logo panel ── */}
                                                 <div className="relative h-[150px] w-full bg-white flex items-center justify-center px-10 border-b border-provis-border-n">
                                                     {partner.logo ? (
-                                                        <img
+                                                                                                                <Image
                                                             src={partner.logo}
                                                             alt={`${partner.name} logo`}
+                                                            width={180}
+                                                            height={90}
                                                             className="max-h-[90px] max-w-[180px] w-auto h-auto object-contain select-none group-hover:scale-[1.04] transition-transform duration-500 ease-out"
-                                                            draggable={false}
+                                                            unoptimized
                                                         />
                                                     ) : (
                                                         <span className="font-[family-name:var(--font-outfit-var)] font-black text-[64px] text-provis-h1/10 select-none leading-none">
@@ -185,7 +188,7 @@ export default function PartnersPage() {
                     <div className="bg-provis-orange-t1 rounded-section p-8 md:p-12 mb-12 text-center border border-provis-orange/20">
                         <SectionLabel className="justify-center">Become a Partner</SectionLabel>
                         <h2 className="font-[family-name:var(--font-outfit-var)] font-black text-[clamp(24px,3vw,32px)] text-provis-h1 tracking-[-0.03em] mb-4">
-                            Don't see your region? Want to represent us?
+                            Don&apos;t see your region? Want to represent us?
                         </h2>
                         <p className="font-[family-name:var(--font-dm-var)] text-[16px] text-provis-body max-w-2xl mx-auto">
                             We are continuously expanding our footprint. If you are a distributor or agent interested in adding Provis Biolabs products to your portfolio, please reach out via the form below.
@@ -196,6 +199,13 @@ export default function PartnersPage() {
                     </FadeUp>
                 </div>
             </section>
-        </div>
+        </div>
+        </main>
     )
 }
+
+
+
+
+
+

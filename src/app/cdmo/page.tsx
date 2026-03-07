@@ -2,7 +2,7 @@ import FadeUp from '@/components/ui/FadeUp'
 import SectionLabel from '@/components/ui/SectionLabel'
 import OrangeButton from '@/components/ui/OrangeButton'
 import Image from 'next/image'
-import { Check, FlaskConical, Factory, Microscope, Dna, ArrowRightLeft, FolderOpen, ShieldCheck, Filter } from 'lucide-react'
+import { Check, FlaskConical, Factory, Microscope, Dna, ArrowRightLeft, ShieldCheck, Filter } from 'lucide-react'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -30,6 +30,7 @@ const process = [
 
 export default function CDMOPage() {
     return (
+        <main className="flex-1 w-full">
         <section className="pt-[128px] pb-24 bg-white min-h-screen">
             <div className="container">
                 {/* Hero */}
@@ -275,6 +276,11 @@ export default function CDMOPage() {
                     </div>
                 </FadeUp>
             </div>
-        </section>
+        </section>
+        </main>
     )
 }
+
+
+
+

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function ProductsPage() {
     return (
-        <main className="w-full bg-[#FAFAF8] min-h-screen">
+        <main className="flex-1 w-full w-full bg-[#FAFAF8] min-h-screen">
             {/* Page Header */}
             <section className="relative px-6 lg:px-16 pt-40 pb-20 overflow-hidden bg-white border-b border-provis-border-n">
                 <div className="max-w-[1440px] mx-auto relative z-10 flex flex-col md:flex-row items-center gap-12">
@@ -45,3 +45,6 @@ export default function ProductsPage() {
         </main>
     );
 }
+
+
+

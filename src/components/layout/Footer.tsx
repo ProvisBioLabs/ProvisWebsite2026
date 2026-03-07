@@ -15,7 +15,7 @@ const footerLinks: Record<string, { name: string; href: string }[]> = {
         { name: 'All Products', href: '/products' },
     ],
     'Science & Innovation': [
-        { name: 'Technology Platform', href: '/technology' },
+        { name: 'Technology Platform', href: '/science' },
         { name: 'Facilities', href: '/facilities' },
         { name: 'Quality Systems', href: '/facilities#quality' },
         { name: 'Certifications', href: '/facilities#certifications' },
@@ -151,3 +151,4 @@ export default function Footer() {
         </footer>
     )
 }
+

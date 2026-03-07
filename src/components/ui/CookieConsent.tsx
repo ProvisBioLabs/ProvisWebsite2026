@@ -1,19 +1,13 @@
 'use client';
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export default function CookieConsent() {
-    const [show, setShow] = useState(false);
-    const [mounted, setMounted] = useState(false);
-
-    useEffect(() => {
-        setMounted(true);
-        const consent = localStorage.getItem('cookie-consent');
-        if (!consent) {
-            setShow(true);
-        }
-    }, []);
+    const [show, setShow] = useState(() => {
+        if (typeof window === 'undefined') return false;
+        return !localStorage.getItem('cookie-consent');
+    });
 
     const handleAccept = () => {
         localStorage.setItem('cookie-consent', 'accepted');
@@ -24,8 +18,6 @@ export default function CookieConsent() {
         localStorage.setItem('cookie-consent', 'declined');
         setShow(false);
     };
-
-    if (!mounted) return null;
 
     return (
         <AnimatePresence>

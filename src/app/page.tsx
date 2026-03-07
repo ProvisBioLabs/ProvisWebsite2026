@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   return (
-    <main className="w-full">
+    <main className="flex-1 w-full">
       <HeroSection />
       <AboutStrip />
       <ProductsOverview />
@@ -25,3 +25,6 @@ export default function HomePage() {
     </main>
   );
 }
+
+
+

@@ -58,7 +58,7 @@ const ProductsSection: React.FC = () => {
                             <span style={{ width: 24, height: 2, background: '#F26522', borderRadius: 2 }} />
                             <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#F26522' }}>Our Products</span>
                         </div>
-                        <h2 className="ps-h" style={{ fontSize: 'clamp(28px, 4vw, 52px)', fontWeight: 800, lineHeight: 1.05, letterSpacing: '-0.03em', color: '#0D0D0D' }}>
+                        <h2 className="ps-h" style={{ fontSize: 'clamp(28px, 4vw, 52px)', fontWeight: 800, lineHeight: 1.05, letterSpacing: '-0.03em', color: '#3d1900' }}>
                             Premium bioreagents &{' '}
                             <span style={{ color: '#F26522' }}>bio-APIs</span>
                         </h2>
@@ -77,7 +77,7 @@ const ProductsSection: React.FC = () => {
                             style={{
                                 padding: '9px 24px',
                                 fontSize: 13, fontWeight: 700, letterSpacing: '0.01em',
-                                color: tab === i ? '#0D0D0D' : '#9898A8',
+                                color: tab === i ? '#3d1900' : '#9898A8',
                                 background: tab === i ? '#fff' : 'transparent',
                                 border: 'none', borderRadius: 8,
                                 cursor: 'pointer', fontFamily: 'inherit',
@@ -130,7 +130,7 @@ const ProductsSection: React.FC = () => {
                             </div>
 
                             {/* Name */}
-                            <div style={{ fontSize: 15, fontWeight: 700, color: '#0D0D0D', marginBottom: 10, letterSpacing: '-0.01em', lineHeight: 1.35 }}>
+                            <div style={{ fontSize: 15, fontWeight: 700, color: '#3d1900', marginBottom: 10, letterSpacing: '-0.01em', lineHeight: 1.35 }}>
                                 {product.name}
                             </div>
 
@@ -170,3 +170,4 @@ const ProductsSection: React.FC = () => {
 };
 
 export default ProductsSection;
+

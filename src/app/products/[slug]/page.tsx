@@ -1,14 +1,14 @@
 import { products, getProductBySlug } from '@/data/products'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
-import { ChevronRight, Leaf, ShieldCheck, ArrowLeft, CheckCircle2, FlaskConical, Dna } from 'lucide-react'
+import { ChevronRight, Leaf, ArrowLeft, CheckCircle2, FlaskConical } from 'lucide-react'
 import OrangeButton from '@/components/ui/OrangeButton'
 import FadeUp from '@/components/ui/FadeUp'
 import Image from 'next/image'
 import type { Metadata } from 'next'
 
 export function generateStaticParams() {
-    return products.map(p => ({ slug: p.id }))
+    return products.map(p => ({ slug: p.slug }))
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -29,6 +29,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     const related = products.filter(p => p.category === product.category && p.id !== product.id).slice(0, 3)
 
     return (
+        <main className="flex-1 w-full">
         <section className="pt-[128px] pb-24 bg-white min-h-screen">
             <div className="container max-w-[960px]">
 
@@ -209,6 +210,12 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
                     <ArrowLeft size={14} /> Back to All Products
                 </Link>
             </div>
-        </section>
+        </section>
+        </main>
     )
 }
+
+
+
+
+

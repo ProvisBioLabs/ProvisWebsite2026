@@ -5,6 +5,7 @@ import ContactForm from '@/components/forms/ContactForm'
 
 export default function ContactPage() {
     return (
+        <main className="flex-1 w-full">
         <section className="pt-[128px] pb-24 bg-white">
             <div className="container">
                 <FadeUp className="mb-12">
@@ -77,6 +78,10 @@ export default function ContactPage() {
                     </FadeUp>
                 </div>
             </div>
-        </section>
+        </section>
+        </main>
     )
 }
+
+
+

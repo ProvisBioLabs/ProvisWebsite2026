@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 
 export default function SciencePage() {
     return (
+        <main className="flex-1 w-full">
         <section className="pt-[128px] pb-24 bg-white min-h-screen">
             <div className="container">
                 {/* Hero */}
@@ -72,6 +73,10 @@ export default function SciencePage() {
                     </FadeUp>
                 </div>
             </div>
-        </section>
+        </section>
+        </main>
     )
 }
+
+
+

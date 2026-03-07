@@ -5,7 +5,7 @@ import SectionLabel from '@/components/ui/SectionLabel'
 import OrangeButton from '@/components/ui/OrangeButton'
 import {
     ChevronRight, FlaskConical, CheckCircle2, Layers, Sparkles,
-    Microscope, ArrowUpRight, Leaf, ShieldCheck, Zap, Globe, Clock, Award
+    Microscope, ArrowUpRight, Leaf, ShieldCheck, Globe, Clock, Award
 } from 'lucide-react'
 
 export const metadata: Metadata = {
@@ -61,6 +61,7 @@ const whyUs = [
 
 export default function SyntheticPeptidesPage() {
     return (
+        <main className="flex-1 w-full">
         <section className="pt-[128px] pb-24 bg-white min-h-screen">
             <div className="container max-w-[960px]">
 
@@ -238,7 +239,7 @@ export default function SyntheticPeptidesPage() {
                         <p className="font-[family-name:var(--font-dm-var)] text-[14px] text-provis-body mb-6">
                             Contact us to discuss your peptide requirements — from microgram discovery quantities to commercial API scale.
                         </p>
-                        <OrangeButton href="/business-enquiry" size="lg">
+                        <OrangeButton href="/contact?type=business-enquiry" size="lg">
                             Business Enquiry <ArrowUpRight size={16} />
                         </OrangeButton>
                     </div>
@@ -250,6 +251,12 @@ export default function SyntheticPeptidesPage() {
                     </Link>
                 </div>
             </div>
-        </section>
+        </section>
+        </main>
     )
 }
+
+
+
+
+

@@ -5,7 +5,7 @@ import SectionLabel from '@/components/ui/SectionLabel'
 import OrangeButton from '@/components/ui/OrangeButton'
 import {
     ChevronRight, CheckCircle2, FlaskConical, Microscope,
-    Layers, Dna, ArrowUpRight, Award, Beaker, Building2
+    Dna, ArrowUpRight, Award, Building2
 } from 'lucide-react'
 
 export const metadata: Metadata = {
@@ -50,6 +50,7 @@ const provenStats = [
 
 export default function BiosimilarsPage() {
     return (
+        <main className="flex-1 w-full">
         <section className="pt-[128px] pb-24 bg-white min-h-screen">
             <div className="container max-w-[960px]">
 
@@ -272,12 +273,12 @@ export default function BiosimilarsPage() {
                             </span>
                         </div>
                         <h3 className="font-[family-name:var(--font-outfit-var)] font-bold text-[clamp(20px,3vw,26px)] text-provis-h1 mb-2">
-                            Let's Advance Global Biosimilar Access Together
+                            Let&apos;s Advance Global Biosimilar Access Together
                         </h3>
                         <p className="font-[family-name:var(--font-dm-var)] text-[14px] text-provis-body mb-6 max-w-xl mx-auto">
                             Partner with Provis to accelerate your biosimilar portfolio with proven technologies, comprehensive development support and a shared commitment to expanding patient access to life-changing biologics.
                         </p>
-                        <OrangeButton href="/business-enquiry" size="lg">
+                        <OrangeButton href="/contact?type=business-enquiry" size="lg">
                             Request More Info <ArrowUpRight size={16} />
                         </OrangeButton>
                     </div>
@@ -289,6 +290,12 @@ export default function BiosimilarsPage() {
                     </Link>
                 </div>
             </div>
-        </section>
+        </section>
+        </main>
     )
 }
+
+
+
+
+

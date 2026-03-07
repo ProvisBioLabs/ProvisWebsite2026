@@ -14,9 +14,9 @@ const bioApis = [
 
 const bioReagents = [
     { title: 'Provinase®', desc: 'Genetically engineered endonuclease from Serratia marcescens expressed in E. coli for nucleic acid clearance.', tag: 'Bio-Reagent · Bioprocessing', icon: '🔬', theme: 'teal', link: '/products/provinase' },
-    { title: 'Recombinant Human Albumin', desc: 'High-purity excipient in vaccines and vital cell culture supplement, animal origin-free for enhanced safety.', tag: 'Bio-Reagent · Cell Culture', icon: '🧫', theme: 'gold', link: '/products/rh-albumin' },
+    { title: 'Recombinant Human Albumin', desc: 'High-purity excipient in vaccines and vital cell culture supplement, animal origin-free for enhanced safety.', tag: 'Bio-Reagent · Cell Culture', icon: '🧫', theme: 'gold', link: '/products/recombinant-albumin' },
     { title: 'Trypsin USP-Grade', desc: 'Recombinant trypsin essential for insulin production and optimized for high-performance cell culture applications.', tag: 'Bio-Reagent · Insulin Mfg', icon: '🧪', theme: 'sage', link: '/products/trypsin' },
-    { title: 'Carboxypeptidase B', desc: 'Serine protease that efficiently cleaves C-terminal lysine and arginine residues from proteins with high specificity.', tag: 'Bio-Reagent · Proteomics', icon: '⚙️', theme: 'slate', link: '/products/carboxypeptidase' },
+    { title: 'Carboxypeptidase B', desc: 'Serine protease that efficiently cleaves C-terminal lysine and arginine residues from proteins with high specificity.', tag: 'Bio-Reagent · Proteomics', icon: '⚙️', theme: 'slate', link: '/products/carboxypeptidase-b' },
 ];
 
 const peptides = [
@@ -78,7 +78,7 @@ const ProductsOverview: React.FC = () => {
 
                     {/* Product Grid */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                        {tabs[activeTab].data.map((product, idx) => (
+                        {tabs[activeTab].data.map((product) => (
                             <Link href={product.link} key={product.title} className="group block bg-white rounded-2xl overflow-hidden border border-provis-border-n transition-all hover:-translate-y-1.5 hover:shadow-2xl hover:shadow-provis-brand/10 hover:border-provis-brand/30">
                                 <div className={`h-40 flex items-center justify-center text-[56px] relative overflow-hidden ${themeMap[product.theme as keyof typeof themeMap]}`}>
                                     <span className="relative z-10 group-hover:scale-110 transition-transform duration-300">{product.icon}</span>
@@ -108,3 +108,5 @@ const ProductsOverview: React.FC = () => {
 };
 
 export default ProductsOverview;
+
+

@@ -3,7 +3,7 @@ import Link from 'next/link'
 import FadeUp from '@/components/ui/FadeUp'
 import SectionLabel from '@/components/ui/SectionLabel'
 import OrangeButton from '@/components/ui/OrangeButton'
-import { ChevronRight, CheckCircle2, FlaskConical, Microscope, ArrowUpRight, Leaf, Award } from 'lucide-react'
+import { ChevronRight, CheckCircle2,  Microscope, ArrowUpRight, Leaf, Award } from 'lucide-react'
 
 export const metadata: Metadata = {
     title: 'PNGase F — N-Glycan Release Enzyme | Provis Biolabs',
@@ -41,6 +41,7 @@ const comparison = [
 
 export default function PNGaseFPage() {
     return (
+        <main className="flex-1 w-full">
         <section className="pt-[128px] pb-24 bg-white min-h-screen">
             <div className="container max-w-[960px]">
 
@@ -176,6 +177,11 @@ export default function PNGaseFPage() {
                     </Link>
                 </div>
             </div>
-        </section>
+        </section>
+        </main>
     )
 }
+
+
+
+

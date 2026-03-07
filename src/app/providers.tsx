@@ -7,7 +7,8 @@ interface ProvidersProps {
 }
 
 const Providers: React.FC<ProvidersProps> = ({ children }) => {
-    return <>{children}</>;
+    return <div className="contents">{children}</div>;
 };
 
 export default Providers;
+

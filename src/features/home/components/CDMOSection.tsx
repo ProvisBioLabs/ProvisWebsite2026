@@ -49,7 +49,7 @@ const CDMOSection: React.FC = () => {
                         <span style={{ width: 24, height: 2, background: '#F26522', borderRadius: 2 }} />
                         <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#F26522' }}>CDMO Services</span>
                     </div>
-                    <h2 className="cd-h" style={{ fontSize: 'clamp(28px, 3.5vw, 46px)', fontWeight: 800, lineHeight: 1.06, letterSpacing: '-0.03em', color: '#0D0D0D', marginBottom: 22 }}>
+                    <h2 className="cd-h" style={{ fontSize: 'clamp(28px, 3.5vw, 46px)', fontWeight: 800, lineHeight: 1.06, letterSpacing: '-0.03em', color: '#3d1900', marginBottom: 22 }}>
                         From gene to{' '}
                         <span style={{ color: '#F26522' }}>finished product</span>
                     </h2>
@@ -92,7 +92,7 @@ const CDMOSection: React.FC = () => {
                         {/* Tag */}
                         <div style={{
                             position: 'absolute', bottom: 20, right: 20,
-                            background: '#0D0D0D', color: '#fff',
+                            background: '#3d1900', color: '#fff',
                             fontSize: 11, fontWeight: 700, letterSpacing: '0.1em',
                             textTransform: 'uppercase', padding: '7px 16px', borderRadius: 8,
                         }}>Multi-kL GMP</div>
@@ -118,7 +118,7 @@ const CDMOSection: React.FC = () => {
                                     fontSize: 11, fontWeight: 800, color: '#F26522',
                                 }}>{cap.step}</div>
                                 <div>
-                                    <div style={{ fontSize: 14, fontWeight: 700, color: '#0D0D0D', marginBottom: 4, letterSpacing: '-0.01em' }}>{cap.title}</div>
+                                    <div style={{ fontSize: 14, fontWeight: 700, color: '#3d1900', marginBottom: 4, letterSpacing: '-0.01em' }}>{cap.title}</div>
                                     <div style={{ fontSize: 13, color: '#6B6B7B', lineHeight: 1.6 }}>{cap.desc}</div>
                                 </div>
                             </div>
@@ -139,3 +139,4 @@ const CDMOSection: React.FC = () => {
 };
 
 export default CDMOSection;
+

@@ -1,6 +1,6 @@
 'use client'
 import Link from 'next/link'
-// import { cn } from '@/lib/utils'
+const cn = (...classes: Array<string | undefined>) => classes.filter(Boolean).join(' ')
 
 interface Props {
     href?: string
@@ -36,3 +36,4 @@ export default function OrangeButton({
     if (href) return <Link href={href} className={cls}>{children}</Link>
     return <button type={type} onClick={onClick} disabled={disabled} className={cls}>{children}</button>
 }
+

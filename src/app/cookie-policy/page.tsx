@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 export default function CookiePolicyPage() {
     return (
-        <main className="min-h-screen bg-[#FAFAFA] pt-32 pb-24 px-6 md:px-12">
+        <main className="flex-1 w-full min-h-screen bg-[#FAFAFA] pt-32 pb-24 px-6 md:px-12">
             <div className="max-w-4xl mx-auto bg-white rounded-2xl shadow-sm border border-black/5 p-8 md:p-16">
                 <div className="mb-12 border-b border-black/5 pb-8">
                     <h1 className="text-4xl md:text-5xl font-bold text-[#1A1A2E] tracking-tight mb-4">
@@ -71,10 +71,10 @@ export default function CookiePolicyPage() {
                         <p className="mb-4">
                             If you have any questions about our use of cookies or other technologies, please contact us at:
                         </p>
-                        <div className="bg-[#1A1A2E] text-white p-6 rounded-xl inline-block mt-2">
+                        <div className="bg-provis-orange-t1 text-provis-h1 p-6 rounded-xl inline-block mt-2">
                             <p className="font-medium">Provis Biolabs</p>
-                            <p className="text-white/80 mt-1">
-                                Email: <a href="mailto:info@provisbiolabs.com" className="hover:text-[#F26522] transition-colors underline underline-offset-4">info@provisbiolabs.com</a>
+                            <p className="text-provis-body mt-1">
+                                Email: <a href="mailto:info@provisbiolabs.com" className="hover:text-provis-orange transition-colors underline underline-offset-4">info@provisbiolabs.com</a>
                             </p>
                         </div>
                     </section>
@@ -92,3 +92,7 @@ export default function CookiePolicyPage() {
         </main>
     );
 }
+
+
+
+

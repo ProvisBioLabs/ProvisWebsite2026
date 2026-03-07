@@ -47,8 +47,6 @@ export default function Navbar() {
                     : 'text-[#7a5034] hover:text-provis-orange border-transparent hover:border-provis-orange/30'
         }`
 
-    const navH = scrolled ? 64 : 76
-
     return (
         <>
             <motion.header
@@ -247,7 +245,7 @@ export default function Navbar() {
                     >
                         {/* Search */}
                         <div className="px-5 py-4 border-b border-provis-border-n">
-                            <SearchSuggest isMobile onCloseMobile={() => setMobileOpen(false)} />
+                            <SearchSuggest />
                         </div>
 
                         <div className="px-5 py-6 flex flex-col gap-1">
@@ -277,3 +275,6 @@ export default function Navbar() {
         </>
     )
 }
+
+
+

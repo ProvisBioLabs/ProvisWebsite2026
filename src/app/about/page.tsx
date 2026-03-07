@@ -24,6 +24,7 @@ const provisValues = [
 
 export default function AboutPage() {
     return (
+        <main className="flex-1 w-full">
         <div className="bg-white min-h-screen">
 
             {/* ── Hero ── */}
@@ -300,6 +301,10 @@ export default function AboutPage() {
                     <OrangeButton href="/founder" size="lg">Meet Our Founder →</OrangeButton>
                 </FadeUp>
             </section>
-        </div>
+        </div>
+        </main>
     )
 }
+
+
+

@@ -4,7 +4,7 @@ import FadeUp from '@/components/ui/FadeUp'
 import SectionLabel from '@/components/ui/SectionLabel'
 import OrangeButton from '@/components/ui/OrangeButton'
 import Image from 'next/image'
-import { Briefcase, Users, Award, Leaf, BookOpen, Mic } from 'lucide-react'
+import { Briefcase, Award, BookOpen } from 'lucide-react'
 
 const achievements = [
     { icon: <Briefcase size={18} />, value: '23+', label: 'Years in Biopharma' },
@@ -17,6 +17,7 @@ const achievements = [
 
 export default function FounderPage() {
     return (
+        <main className="flex-1 w-full">
         <div className="bg-white min-h-screen">
 
             {/* ── Hero — single contained section ── */}
@@ -171,9 +172,15 @@ export default function FounderPage() {
                     <p className="font-[family-name:var(--font-dm-var)] text-[16px] text-provis-body/70 mb-6">
                         Interested in exploring strategic partnerships or discussing the future of biopharma?
                     </p>
-                    <OrangeButton href="/business-enquiry" size="md">Connect with Dr. Reddy</OrangeButton>
+                    <OrangeButton href="/contact?type=business-enquiry" size="md">Connect with Dr. Reddy</OrangeButton>
                 </FadeUp>
             </section>
-        </div>
+        </div>
+        </main>
     )
 }
+
+
+
+
+

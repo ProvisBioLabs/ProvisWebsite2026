@@ -37,6 +37,7 @@ const newsItems = [
 
 export default function NewsEventsPage() {
     return (
+        <main className="flex-1 w-full">
         <section className="pt-[128px] pb-24 bg-white min-h-screen">
             <div className="container">
                 {/* Hero */}
@@ -89,6 +90,10 @@ export default function NewsEventsPage() {
                     ))}
                 </div>
             </div>
-        </section>
+        </section>
+        </main>
     )
 }
+
+
+
