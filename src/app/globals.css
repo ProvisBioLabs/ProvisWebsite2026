@@ -1,26 +1,189 @@
 @import "tailwindcss";
 
+/* ============================================================
+   PROVIS BIOLABS — Premium Design System v4
+   World-class: #f56f31 + white, zero black, warm & premium
+   ============================================================ */
+
+/* ── Tailwind v4 Custom Tokens ─────────────────────────────── */
+@theme {
+  /* Brand */
+  --color-provis-orange: #f56f31;
+  --color-provis-orange-lt: #f7834e;
+  --color-provis-orange-dk: #d95c22;
+
+  /* Orange tints */
+  --color-provis-orange-t1: #fff2eb;
+  --color-provis-orange-t2: #ffe4d4;
+  --color-provis-orange-t3: #ffd1b8;
+
+  /* Warm text scale (zero black) */
+  --color-provis-h1: #3d1900;
+  /* warm deep for headings   */
+  --color-provis-body: #7a5034;
+  /* warm brown for body text */
+  --color-provis-muted: #b89a80;
+  /* subtle warm muted text   */
+
+  /* Backgrounds */
+  --color-provis-off-white: #fff9f5;
+  /* very warm white bg       */
+  --color-provis-cream: #fff4ef;
+  /* slightly deeper cream    */
+
+  /* Borders */
+  --color-provis-border: rgba(245, 111, 49, 0.25);
+  --color-provis-border-n: rgba(245, 111, 49, 0.14);
+
+  /* Shadows / misc */
+  --shadow-card: 0 2px 12px rgba(245, 111, 49, 0.08), 0 1px 3px rgba(245, 111, 49, 0.05);
+  --shadow-card-h: 0 8px 36px rgba(245, 111, 49, 0.16), 0 2px 8px rgba(245, 111, 49, 0.08);
+
+  /* Border radius */
+  --radius-pill: 9999px;
+  --radius-section: 24px;
+  --radius-card: 16px;
+}
+
+/* ── CSS variable aliases for inline style usage ─────────────── */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --orange: #f56f31;
+  --orange-dark: #d95c22;
+  --orange-muted: rgba(245, 111, 49, 0.1);
+  --white: #FFFFFF;
+  --off-white: #fff9f5;
+
+  --font: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ease: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in: cubic-bezier(0.6, 0, 0.74, 0.04);
+
+  /* Radius tokens */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --r-pill: 100px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* ── RESET ─────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font);
+  color: #7a5034;
+  background: #ffffff;
+  overflow-x: hidden;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+video {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* ── SELECTION ──────────────────────────────────────────────── */
+::selection {
+  background: rgba(245, 111, 49, 0.18);
+  color: #3d1900;
+}
+
+/* ── SCROLLBAR ──────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(245, 111, 49, 0.25);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 111, 49, 0.45);
+}
+
+/* ── UTILITIES ──────────────────────────────────────────────── */
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f56f31;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 20px;
+  height: 2px;
+  background: #f56f31;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+/* Container utility */
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding: 0 48px;
+  }
+}
+
+/* Tailwind alias shorthands used throughout the app */
+.rounded-pill {
+  border-radius: 9999px;
+}
+
+.rounded-section {
+  border-radius: 24px;
+}
+
+.rounded-card {
+  border-radius: 16px;
+}
+
+.shadow-card {
+  box-shadow: 0 2px 12px rgba(245, 111, 49, 0.08), 0 1px 3px rgba(245, 111, 49, 0.05);
+}
+
+.shadow-card-h {
+  box-shadow: 0 8px 36px rgba(245, 111, 49, 0.16), 0 2px 8px rgba(245, 111, 49, 0.08);
 }

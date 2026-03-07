@@ -1,0 +1,33 @@
+
+> provisapp@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 1 errors:
+./src/components/layout/Navbar.tsx:9:1
+Module not found: Can't resolve './SearchSuggest'
+   7 | import { Menu, X, ChevronDown, Search, ArrowRight } from 'lucide-react'
+   8 | import { navItems } from '@/data/nav'
+>  9 | import SearchSuggest from './SearchSuggest'
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Image from 'next/image'
+  11 |
+  12 | export default function Navbar() {
+
+
+
+Import trace:
+  Server Component:
+    ./src/components/layout/Navbar.tsx
+    ./src/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (./src/components/layout/Navbar.tsx:9:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)

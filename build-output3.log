@@ -1,0 +1,1062 @@
+
+> provisapp@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 51 errors:
+./src/app/science/page.tsx:66:123
+Parsing ecmascript source code failed
+  64 |                             </h3>
+  65 |                             <p className="font-[family-name:var(--font-dm-var)] text-[15px] text-provis-body leading-[1.72] mb-6 flex-grow">
+> 66 |                                 Our robust purification platforms ensure removal of host cell proteins and DNA, achieving >99% purity for therapeutic use.
+     |                                                                                                                           ^
+  67 |                             </p>
+  68 |                             <div className="relative h-48 w-full rounded-md overflow-hidden">
+  69 |                                 <Image src="https://placehold.co/600x400?text=Purification" alt="Purification" fill className="object-cover" />
+
+Unexpected token. Did you mean `{'>'}` or `&gt;`?
+
+
+./src/app/contact/page.tsx:4:1
+Module not found: Can't resolve '@/components/forms/ContactForm'
+  2 | import FadeUp from '@/components/ui/FadeUp'
+  3 | import Image from 'next/image'
+> 4 | import ContactForm from '@/components/forms/ContactForm'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | export default function ContactPage() {
+  7 |     return (
+
+Import map: aliased to relative './src/components/forms/ContactForm' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/partners/page.tsx:6:1
+Module not found: Can't resolve '@/components/forms/ContactForm'
+  4 | import SectionLabel from '@/components/ui/SectionLabel'
+  5 | import FadeUp from '@/components/ui/FadeUp'
+> 6 | import ContactForm from '@/components/forms/ContactForm'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import Image from 'next/image'
+  8 | import { MapPin, Phone, Mail, ArrowUpRight, Globe2 } from 'lucide-react'
+  9 | import { partnerRegions } from '@/data/partners'
+
+Import map: aliased to relative './src/components/forms/ContactForm' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/partners/page.tsx [Client Component Browser]
+    ./src/app/partners/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/partners/page.tsx [Client Component SSR]
+    ./src/app/partners/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/about/page.tsx:7:1
+Module not found: Can't resolve '@/components/ui/AnimatedCounter'
+   5 | import OrangeButton from '@/components/ui/OrangeButton'
+   6 | import Image from 'next/image'
+>  7 | import AnimatedCounter from '@/components/ui/AnimatedCounter'
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { Target, Lightbulb, HandHeart, TreePine, GraduationCap } from 'lucide-react'
+   9 |
+  10 | const stats = [
+
+Import map: aliased to relative './src/components/ui/AnimatedCounter' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/about/page.tsx [Client Component Browser]
+    ./src/app/about/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/about/page.tsx [Client Component SSR]
+    ./src/app/about/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/about/page.tsx:3:1
+Module not found: Can't resolve '@/components/ui/FadeUp'
+  1 | 'use client'
+  2 | import { motion } from 'framer-motion'
+> 3 | import FadeUp from '@/components/ui/FadeUp'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import SectionLabel from '@/components/ui/SectionLabel'
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+  6 | import Image from 'next/image'
+
+Import map: aliased to relative './src/components/ui/FadeUp' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/about/page.tsx [Client Component Browser]
+    ./src/app/about/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/about/page.tsx [Client Component SSR]
+    ./src/app/about/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/careers/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/FadeUp'
+  2 | import { motion } from 'framer-motion'
+  3 | import SectionLabel from '@/components/ui/SectionLabel'
+> 4 | import FadeUp from '@/components/ui/FadeUp'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+  6 | import Image from 'next/image'
+  7 | import { Microscope, Users, GraduationCap, ArrowUpRight, MapPin, Mail, Zap, Heart } from 'lucide-react'
+
+Import map: aliased to relative './src/components/ui/FadeUp' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/careers/page.tsx [Client Component Browser]
+    ./src/app/careers/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/careers/page.tsx [Client Component SSR]
+    ./src/app/careers/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/cdmo/page.tsx:1:1
+Module not found: Can't resolve '@/components/ui/FadeUp'
+> 1 | import FadeUp from '@/components/ui/FadeUp'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import SectionLabel from '@/components/ui/SectionLabel'
+  3 | import OrangeButton from '@/components/ui/OrangeButton'
+  4 | import Image from 'next/image'
+
+Import map: aliased to relative './src/components/ui/FadeUp' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/contact/page.tsx:2:1
+Module not found: Can't resolve '@/components/ui/FadeUp'
+  1 | import SectionLabel from '@/components/ui/SectionLabel'
+> 2 | import FadeUp from '@/components/ui/FadeUp'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import Image from 'next/image'
+  4 | import ContactForm from '@/components/forms/ContactForm'
+  5 |
+
+Import map: aliased to relative './src/components/ui/FadeUp' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/facilities/page.tsx:1:1
+Module not found: Can't resolve '@/components/ui/FadeUp'
+> 1 | import FadeUp from '@/components/ui/FadeUp'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import SectionLabel from '@/components/ui/SectionLabel'
+  3 | import OrangeButton from '@/components/ui/OrangeButton'
+  4 | import Image from 'next/image'
+
+Import map: aliased to relative './src/components/ui/FadeUp' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/founder/page.tsx:3:1
+Module not found: Can't resolve '@/components/ui/FadeUp'
+  1 | 'use client'
+  2 | import { motion } from 'framer-motion'
+> 3 | import FadeUp from '@/components/ui/FadeUp'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import SectionLabel from '@/components/ui/SectionLabel'
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+  6 | import Image from 'next/image'
+
+Import map: aliased to relative './src/components/ui/FadeUp' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/founder/page.tsx [Client Component Browser]
+    ./src/app/founder/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/founder/page.tsx [Client Component SSR]
+    ./src/app/founder/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/infrastructure/page.tsx:1:1
+Module not found: Can't resolve '@/components/ui/FadeUp'
+> 1 | import FadeUp from '@/components/ui/FadeUp'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import SectionLabel from '@/components/ui/SectionLabel'
+  3 | import OrangeButton from '@/components/ui/OrangeButton'
+  4 | import { ImageIcon, Factory, Microscope, FlaskConical, Thermometer, Wind } from 'lucide-react'
+
+Import map: aliased to relative './src/components/ui/FadeUp' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/news-events/page.tsx:1:1
+Module not found: Can't resolve '@/components/ui/FadeUp'
+> 1 | import FadeUp from '@/components/ui/FadeUp'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import SectionLabel from '@/components/ui/SectionLabel'
+  3 | import Image from 'next/image'
+  4 | import type { Metadata } from 'next'
+
+Import map: aliased to relative './src/components/ui/FadeUp' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/partners/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/FadeUp'
+  3 | import { useState } from 'react'
+  4 | import SectionLabel from '@/components/ui/SectionLabel'
+> 5 | import FadeUp from '@/components/ui/FadeUp'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import ContactForm from '@/components/forms/ContactForm'
+  7 | import Image from 'next/image'
+  8 | import { MapPin, Phone, Mail, ArrowUpRight, Globe2 } from 'lucide-react'
+
+Import map: aliased to relative './src/components/ui/FadeUp' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/partners/page.tsx [Client Component Browser]
+    ./src/app/partners/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/partners/page.tsx [Client Component SSR]
+    ./src/app/partners/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/[slug]/page.tsx:6:1
+Module not found: Can't resolve '@/components/ui/FadeUp'
+  4 | import { ChevronRight, Leaf, ShieldCheck, ArrowLeft, CheckCircle2, FlaskConical, Dna } from 'lucide-react'
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+> 6 | import FadeUp from '@/components/ui/FadeUp'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import Image from 'next/image'
+  8 | import type { Metadata } from 'next'
+  9 |
+
+Import map: aliased to relative './src/components/ui/FadeUp' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/biosimilars/page.tsx:3:1
+Module not found: Can't resolve '@/components/ui/FadeUp'
+  1 | import { Metadata } from 'next'
+  2 | import Link from 'next/link'
+> 3 | import FadeUp from '@/components/ui/FadeUp'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import SectionLabel from '@/components/ui/SectionLabel'
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+  6 | import {
+
+Import map: aliased to relative './src/components/ui/FadeUp' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/pngase-f/page.tsx:3:1
+Module not found: Can't resolve '@/components/ui/FadeUp'
+  1 | import { Metadata } from 'next'
+  2 | import Link from 'next/link'
+> 3 | import FadeUp from '@/components/ui/FadeUp'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import SectionLabel from '@/components/ui/SectionLabel'
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+  6 | import { ChevronRight, CheckCircle2, FlaskConical, Microscope, ArrowUpRight, Leaf, Award } from 'lucide-react'
+
+Import map: aliased to relative './src/components/ui/FadeUp' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/synthetic-peptides/page.tsx:3:1
+Module not found: Can't resolve '@/components/ui/FadeUp'
+  1 | import { Metadata } from 'next'
+  2 | import Link from 'next/link'
+> 3 | import FadeUp from '@/components/ui/FadeUp'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import SectionLabel from '@/components/ui/SectionLabel'
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+  6 | import {
+
+Import map: aliased to relative './src/components/ui/FadeUp' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/about/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/OrangeButton'
+  3 | import FadeUp from '@/components/ui/FadeUp'
+  4 | import SectionLabel from '@/components/ui/SectionLabel'
+> 5 | import OrangeButton from '@/components/ui/OrangeButton'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import Image from 'next/image'
+  7 | import AnimatedCounter from '@/components/ui/AnimatedCounter'
+  8 | import { Target, Lightbulb, HandHeart, TreePine, GraduationCap } from 'lucide-react'
+
+Import map: aliased to relative './src/components/ui/OrangeButton' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/about/page.tsx [Client Component Browser]
+    ./src/app/about/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/about/page.tsx [Client Component SSR]
+    ./src/app/about/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/careers/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/OrangeButton'
+  3 | import SectionLabel from '@/components/ui/SectionLabel'
+  4 | import FadeUp from '@/components/ui/FadeUp'
+> 5 | import OrangeButton from '@/components/ui/OrangeButton'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import Image from 'next/image'
+  7 | import { Microscope, Users, GraduationCap, ArrowUpRight, MapPin, Mail, Zap, Heart } from 'lucide-react'
+  8 | import type { Metadata } from 'next'
+
+Import map: aliased to relative './src/components/ui/OrangeButton' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/careers/page.tsx [Client Component Browser]
+    ./src/app/careers/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/careers/page.tsx [Client Component SSR]
+    ./src/app/careers/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/cdmo/page.tsx:3:1
+Module not found: Can't resolve '@/components/ui/OrangeButton'
+  1 | import FadeUp from '@/components/ui/FadeUp'
+  2 | import SectionLabel from '@/components/ui/SectionLabel'
+> 3 | import OrangeButton from '@/components/ui/OrangeButton'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import Image from 'next/image'
+  5 | import { Check, FlaskConical, Factory, Microscope, Dna, ArrowRightLeft, FolderOpen, ShieldCheck, Filter } from 'lucide-react'
+  6 | import type { Metadata } from 'next'
+
+Import map: aliased to relative './src/components/ui/OrangeButton' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/facilities/page.tsx:3:1
+Module not found: Can't resolve '@/components/ui/OrangeButton'
+  1 | import FadeUp from '@/components/ui/FadeUp'
+  2 | import SectionLabel from '@/components/ui/SectionLabel'
+> 3 | import OrangeButton from '@/components/ui/OrangeButton'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import Image from 'next/image'
+  5 | import { MapPin, Factory, FlaskConical, Wind, Thermometer, ImageIcon, Microscope } from 'lucide-react'
+  6 | import type { Metadata } from 'next'
+
+Import map: aliased to relative './src/components/ui/OrangeButton' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/founder/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/OrangeButton'
+  3 | import FadeUp from '@/components/ui/FadeUp'
+  4 | import SectionLabel from '@/components/ui/SectionLabel'
+> 5 | import OrangeButton from '@/components/ui/OrangeButton'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import Image from 'next/image'
+  7 | import { Briefcase, Users, Award, Leaf, BookOpen, Mic } from 'lucide-react'
+  8 |
+
+Import map: aliased to relative './src/components/ui/OrangeButton' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/founder/page.tsx [Client Component Browser]
+    ./src/app/founder/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/founder/page.tsx [Client Component SSR]
+    ./src/app/founder/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/infrastructure/page.tsx:3:1
+Module not found: Can't resolve '@/components/ui/OrangeButton'
+  1 | import FadeUp from '@/components/ui/FadeUp'
+  2 | import SectionLabel from '@/components/ui/SectionLabel'
+> 3 | import OrangeButton from '@/components/ui/OrangeButton'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import { ImageIcon, Factory, Microscope, FlaskConical, Thermometer, Wind } from 'lucide-react'
+  5 | import type { Metadata } from 'next'
+  6 |
+
+Import map: aliased to relative './src/components/ui/OrangeButton' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/[slug]/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/OrangeButton'
+  3 | import Link from 'next/link'
+  4 | import { ChevronRight, Leaf, ShieldCheck, ArrowLeft, CheckCircle2, FlaskConical, Dna } from 'lucide-react'
+> 5 | import OrangeButton from '@/components/ui/OrangeButton'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import FadeUp from '@/components/ui/FadeUp'
+  7 | import Image from 'next/image'
+  8 | import type { Metadata } from 'next'
+
+Import map: aliased to relative './src/components/ui/OrangeButton' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/biosimilars/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/OrangeButton'
+  3 | import FadeUp from '@/components/ui/FadeUp'
+  4 | import SectionLabel from '@/components/ui/SectionLabel'
+> 5 | import OrangeButton from '@/components/ui/OrangeButton'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import {
+  7 |     ChevronRight, CheckCircle2, FlaskConical, Microscope,
+  8 |     Layers, Dna, ArrowUpRight, Award, Beaker, Building2
+
+Import map: aliased to relative './src/components/ui/OrangeButton' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/pngase-f/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/OrangeButton'
+  3 | import FadeUp from '@/components/ui/FadeUp'
+  4 | import SectionLabel from '@/components/ui/SectionLabel'
+> 5 | import OrangeButton from '@/components/ui/OrangeButton'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import { ChevronRight, CheckCircle2, FlaskConical, Microscope, ArrowUpRight, Leaf, Award } from 'lucide-react'
+  7 |
+  8 | export const metadata: Metadata = {
+
+Import map: aliased to relative './src/components/ui/OrangeButton' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/synthetic-peptides/page.tsx:5:1
+Module not found: Can't resolve '@/components/ui/OrangeButton'
+  3 | import FadeUp from '@/components/ui/FadeUp'
+  4 | import SectionLabel from '@/components/ui/SectionLabel'
+> 5 | import OrangeButton from '@/components/ui/OrangeButton'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import {
+  7 |     ChevronRight, FlaskConical, CheckCircle2, Layers, Sparkles,
+  8 |     Microscope, ArrowUpRight, Leaf, ShieldCheck, Zap, Globe, Clock, Award
+
+Import map: aliased to relative './src/components/ui/OrangeButton' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/about/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/SectionLabel'
+  2 | import { motion } from 'framer-motion'
+  3 | import FadeUp from '@/components/ui/FadeUp'
+> 4 | import SectionLabel from '@/components/ui/SectionLabel'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+  6 | import Image from 'next/image'
+  7 | import AnimatedCounter from '@/components/ui/AnimatedCounter'
+
+Import map: aliased to relative './src/components/ui/SectionLabel' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/about/page.tsx [Client Component Browser]
+    ./src/app/about/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/about/page.tsx [Client Component SSR]
+    ./src/app/about/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/careers/page.tsx:3:1
+Module not found: Can't resolve '@/components/ui/SectionLabel'
+  1 | 'use client'
+  2 | import { motion } from 'framer-motion'
+> 3 | import SectionLabel from '@/components/ui/SectionLabel'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import FadeUp from '@/components/ui/FadeUp'
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+  6 | import Image from 'next/image'
+
+Import map: aliased to relative './src/components/ui/SectionLabel' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/careers/page.tsx [Client Component Browser]
+    ./src/app/careers/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/careers/page.tsx [Client Component SSR]
+    ./src/app/careers/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/cdmo/page.tsx:2:1
+Module not found: Can't resolve '@/components/ui/SectionLabel'
+  1 | import FadeUp from '@/components/ui/FadeUp'
+> 2 | import SectionLabel from '@/components/ui/SectionLabel'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import OrangeButton from '@/components/ui/OrangeButton'
+  4 | import Image from 'next/image'
+  5 | import { Check, FlaskConical, Factory, Microscope, Dna, ArrowRightLeft, FolderOpen, ShieldCheck, Filter } from 'lucide-react'
+
+Import map: aliased to relative './src/components/ui/SectionLabel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/contact/page.tsx:1:1
+Module not found: Can't resolve '@/components/ui/SectionLabel'
+> 1 | import SectionLabel from '@/components/ui/SectionLabel'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import FadeUp from '@/components/ui/FadeUp'
+  3 | import Image from 'next/image'
+  4 | import ContactForm from '@/components/forms/ContactForm'
+
+Import map: aliased to relative './src/components/ui/SectionLabel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/facilities/page.tsx:2:1
+Module not found: Can't resolve '@/components/ui/SectionLabel'
+  1 | import FadeUp from '@/components/ui/FadeUp'
+> 2 | import SectionLabel from '@/components/ui/SectionLabel'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import OrangeButton from '@/components/ui/OrangeButton'
+  4 | import Image from 'next/image'
+  5 | import { MapPin, Factory, FlaskConical, Wind, Thermometer, ImageIcon, Microscope } from 'lucide-react'
+
+Import map: aliased to relative './src/components/ui/SectionLabel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/founder/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/SectionLabel'
+  2 | import { motion } from 'framer-motion'
+  3 | import FadeUp from '@/components/ui/FadeUp'
+> 4 | import SectionLabel from '@/components/ui/SectionLabel'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+  6 | import Image from 'next/image'
+  7 | import { Briefcase, Users, Award, Leaf, BookOpen, Mic } from 'lucide-react'
+
+Import map: aliased to relative './src/components/ui/SectionLabel' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/founder/page.tsx [Client Component Browser]
+    ./src/app/founder/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/founder/page.tsx [Client Component SSR]
+    ./src/app/founder/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/infrastructure/page.tsx:2:1
+Module not found: Can't resolve '@/components/ui/SectionLabel'
+  1 | import FadeUp from '@/components/ui/FadeUp'
+> 2 | import SectionLabel from '@/components/ui/SectionLabel'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import OrangeButton from '@/components/ui/OrangeButton'
+  4 | import { ImageIcon, Factory, Microscope, FlaskConical, Thermometer, Wind } from 'lucide-react'
+  5 | import type { Metadata } from 'next'
+
+Import map: aliased to relative './src/components/ui/SectionLabel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/news-events/page.tsx:2:1
+Module not found: Can't resolve '@/components/ui/SectionLabel'
+  1 | import FadeUp from '@/components/ui/FadeUp'
+> 2 | import SectionLabel from '@/components/ui/SectionLabel'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import Image from 'next/image'
+  4 | import type { Metadata } from 'next'
+  5 |
+
+Import map: aliased to relative './src/components/ui/SectionLabel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/partners/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/SectionLabel'
+  2 | import { motion, AnimatePresence } from 'framer-motion'
+  3 | import { useState } from 'react'
+> 4 | import SectionLabel from '@/components/ui/SectionLabel'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import FadeUp from '@/components/ui/FadeUp'
+  6 | import ContactForm from '@/components/forms/ContactForm'
+  7 | import Image from 'next/image'
+
+Import map: aliased to relative './src/components/ui/SectionLabel' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/partners/page.tsx [Client Component Browser]
+    ./src/app/partners/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/partners/page.tsx [Client Component SSR]
+    ./src/app/partners/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/biosimilars/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/SectionLabel'
+  2 | import Link from 'next/link'
+  3 | import FadeUp from '@/components/ui/FadeUp'
+> 4 | import SectionLabel from '@/components/ui/SectionLabel'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+  6 | import {
+  7 |     ChevronRight, CheckCircle2, FlaskConical, Microscope,
+
+Import map: aliased to relative './src/components/ui/SectionLabel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/pngase-f/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/SectionLabel'
+  2 | import Link from 'next/link'
+  3 | import FadeUp from '@/components/ui/FadeUp'
+> 4 | import SectionLabel from '@/components/ui/SectionLabel'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+  6 | import { ChevronRight, CheckCircle2, FlaskConical, Microscope, ArrowUpRight, Leaf, Award } from 'lucide-react'
+  7 |
+
+Import map: aliased to relative './src/components/ui/SectionLabel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/synthetic-peptides/page.tsx:4:1
+Module not found: Can't resolve '@/components/ui/SectionLabel'
+  2 | import Link from 'next/link'
+  3 | import FadeUp from '@/components/ui/FadeUp'
+> 4 | import SectionLabel from '@/components/ui/SectionLabel'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+  6 | import {
+  7 |     ChevronRight, FlaskConical, CheckCircle2, Layers, Sparkles,
+
+Import map: aliased to relative './src/components/ui/SectionLabel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/[slug]/page.tsx:1:1
+Module not found: Can't resolve '@/data/products'
+> 1 | import { products, getProductBySlug } from '@/data/products'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { notFound } from 'next/navigation'
+  3 | import Link from 'next/link'
+  4 | import { ChevronRight, Leaf, ShieldCheck, ArrowLeft, CheckCircle2, FlaskConical, Dna } from 'lucide-react'
+
+Import map: aliased to relative './src/data/products' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/about/page.tsx:8:1
+Module not found: Can't resolve 'lucide-react'
+   6 | import Image from 'next/image'
+   7 | import AnimatedCounter from '@/components/ui/AnimatedCounter'
+>  8 | import { Target, Lightbulb, HandHeart, TreePine, GraduationCap } from 'lucide-react'
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 |
+  10 | const stats = [
+  11 |     { value: 2019, label: 'Year Founded' },
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/about/page.tsx [Client Component Browser]
+    ./src/app/about/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/about/page.tsx [Client Component SSR]
+    ./src/app/about/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/careers/page.tsx:7:1
+Module not found: Can't resolve 'lucide-react'
+   5 | import OrangeButton from '@/components/ui/OrangeButton'
+   6 | import Image from 'next/image'
+>  7 | import { Microscope, Users, GraduationCap, ArrowUpRight, MapPin, Mail, Zap, Heart } from 'lucide-react'
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import type { Metadata } from 'next'
+   9 |
+  10 | const perks = [
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/careers/page.tsx [Client Component Browser]
+    ./src/app/careers/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/careers/page.tsx [Client Component SSR]
+    ./src/app/careers/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/cdmo/page.tsx:5:1
+Module not found: Can't resolve 'lucide-react'
+  3 | import OrangeButton from '@/components/ui/OrangeButton'
+  4 | import Image from 'next/image'
+> 5 | import { Check, FlaskConical, Factory, Microscope, Dna, ArrowRightLeft, FolderOpen, ShieldCheck, Filter } from 'lucide-react'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import type { Metadata } from 'next'
+  7 |
+  8 | export const metadata: Metadata = {
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/facilities/page.tsx:5:1
+Module not found: Can't resolve 'lucide-react'
+  3 | import OrangeButton from '@/components/ui/OrangeButton'
+  4 | import Image from 'next/image'
+> 5 | import { MapPin, Factory, FlaskConical, Wind, Thermometer, ImageIcon, Microscope } from 'lucide-react'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import type { Metadata } from 'next'
+  7 |
+  8 | export const metadata: Metadata = {
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/founder/page.tsx:7:1
+Module not found: Can't resolve 'lucide-react'
+   5 | import OrangeButton from '@/components/ui/OrangeButton'
+   6 | import Image from 'next/image'
+>  7 | import { Briefcase, Users, Award, Leaf, BookOpen, Mic } from 'lucide-react'
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | const achievements = [
+  10 |     { icon: <Briefcase size={18} />, value: '23+', label: 'Years in Biopharma' },
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/founder/page.tsx [Client Component Browser]
+    ./src/app/founder/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/founder/page.tsx [Client Component SSR]
+    ./src/app/founder/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/infrastructure/page.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 | import SectionLabel from '@/components/ui/SectionLabel'
+  3 | import OrangeButton from '@/components/ui/OrangeButton'
+> 4 | import { ImageIcon, Factory, Microscope, FlaskConical, Thermometer, Wind } from 'lucide-react'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import type { Metadata } from 'next'
+  6 |
+  7 | export const metadata: Metadata = {
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/partners/page.tsx:8:1
+Module not found: Can't resolve 'lucide-react'
+   6 | import ContactForm from '@/components/forms/ContactForm'
+   7 | import Image from 'next/image'
+>  8 | import { MapPin, Phone, Mail, ArrowUpRight, Globe2 } from 'lucide-react'
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { partnerRegions } from '@/data/partners'
+  10 |
+  11 | export default function PartnersPage() {
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/partners/page.tsx [Client Component Browser]
+    ./src/app/partners/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/partners/page.tsx [Client Component SSR]
+    ./src/app/partners/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/[slug]/page.tsx:4:1
+Module not found: Can't resolve 'lucide-react'
+  2 | import { notFound } from 'next/navigation'
+  3 | import Link from 'next/link'
+> 4 | import { ChevronRight, Leaf, ShieldCheck, ArrowLeft, CheckCircle2, FlaskConical, Dna } from 'lucide-react'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+  6 | import FadeUp from '@/components/ui/FadeUp'
+  7 | import Image from 'next/image'
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/biosimilars/page.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+   4 | import SectionLabel from '@/components/ui/SectionLabel'
+   5 | import OrangeButton from '@/components/ui/OrangeButton'
+>  6 | import {
+     | ^^^^^^^^
+>  7 |     ChevronRight, CheckCircle2, FlaskConical, Microscope,
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  8 |     Layers, Dna, ArrowUpRight, Award, Beaker, Building2
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  9 | } from 'lucide-react'
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export const metadata: Metadata = {
+  12 |     title: 'Biosimilars ΓÇö End-to-End Development Expertise | Provis Biolabs',
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/pngase-f/page.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+  4 | import SectionLabel from '@/components/ui/SectionLabel'
+  5 | import OrangeButton from '@/components/ui/OrangeButton'
+> 6 | import { ChevronRight, CheckCircle2, FlaskConical, Microscope, ArrowUpRight, Leaf, Award } from 'lucide-react'
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | export const metadata: Metadata = {
+  9 |     title: 'PNGase F ΓÇö N-Glycan Release Enzyme | Provis Biolabs',
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/products/synthetic-peptides/page.tsx:6:1
+Module not found: Can't resolve 'lucide-react'
+   4 | import SectionLabel from '@/components/ui/SectionLabel'
+   5 | import OrangeButton from '@/components/ui/OrangeButton'
+>  6 | import {
+     | ^^^^^^^^
+>  7 |     ChevronRight, FlaskConical, CheckCircle2, Layers, Sparkles,
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  8 |     Microscope, ArrowUpRight, Leaf, ShieldCheck, Zap, Globe, Clock, Award
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  9 | } from 'lucide-react'
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export const metadata: Metadata = {
+  12 |     title: 'Synthetic Peptides ΓÇö End-to-End Peptide Solutions | Provis Biolabs',
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (./src/app/science/page.tsx:66:123)
+    at <unknown> (./src/app/contact/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/partners/page.tsx:6:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/about/page.tsx:7:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/about/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/careers/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/cdmo/page.tsx:1:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/contact/page.tsx:2:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/facilities/page.tsx:1:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/founder/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/infrastructure/page.tsx:1:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/news-events/page.tsx:1:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/partners/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/[slug]/page.tsx:6:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/biosimilars/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/pngase-f/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/synthetic-peptides/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/about/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/careers/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/cdmo/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/facilities/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/founder/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/infrastructure/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/[slug]/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/biosimilars/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/pngase-f/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/synthetic-peptides/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/about/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/careers/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/cdmo/page.tsx:2:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/contact/page.tsx:1:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/facilities/page.tsx:2:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/founder/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/infrastructure/page.tsx:2:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/news-events/page.tsx:2:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/partners/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/biosimilars/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/pngase-f/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/synthetic-peptides/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/[slug]/page.tsx:1:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/about/page.tsx:8:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/careers/page.tsx:7:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/cdmo/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/facilities/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/founder/page.tsx:7:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/infrastructure/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/partners/page.tsx:8:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/[slug]/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/biosimilars/page.tsx:6:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/pngase-f/page.tsx:6:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/products/synthetic-peptides/page.tsx:6:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
